@@ -11,14 +11,14 @@
   "dependencies": {
     "@astryxdesign/core": "0.7.17",
     "@stylexjs/stylex": "^0.19.2",
-    "lucide-react": "^1.77.0",
+    "lucide-react": "^1.81.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-force-graph-2d": "^1.29.2"
   },
   "devDependencies": {
     "@astryxdesign/cli": "0.7.17",
-    "vite": "^8.3.8"
+    "vite": "^8.4.0"
   },
   "engines": {
     "node": ">=22.18.0"
