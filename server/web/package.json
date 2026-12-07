@@ -9,16 +9,16 @@
     "themes": "astryx theme build themes/pensieve/pensieve.theme.ts -o src/themes/pensieve/"
   },
   "dependencies": {
-    "@astryxdesign/core": "0.7.17",
+    "@astryxdesign/core": "0.7.18",
     "@stylexjs/stylex": "^0.19.2",
-    "lucide-react": "^1.77.0",
+    "lucide-react": "^1.87.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "react-force-graph-2d": "^1.29.2"
+    "react-force-graph-2d": "^1.29.3"
   },
   "devDependencies": {
-    "@astryxdesign/cli": "0.7.17",
-    "vite": "^8.3.8"
+    "@astryxdesign/cli": "0.7.18",
+    "vite": "^8.4.1"
   },
   "engines": {
     "node": ">=22.18.0"
